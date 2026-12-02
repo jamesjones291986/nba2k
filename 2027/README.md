@@ -12,9 +12,9 @@ In progress. Documenting this year's game as its mechanics are discovered.
 
 ## Research log
 
-- **Dec 2026:** `docs/daily-practice-guide.md`. A 20–25 minute daily practice session
-  for dribbling and scoring moves on the 6'10 point center, with a weekly rotation
-  and a 4-week progression.
+- **Dec 2026:** `docs/daily-practice-guide.md`. A 30-minute daily routine covering every
+  dribble, finishing, jumper, post, and screen move for the 6'10 point center, with
+  step-by-step how-to and reps for each.
 
 *Add findings here as they come in — patch notes, cap breaker observations,
 badge changes vs 2K26, animation availability by build.*
