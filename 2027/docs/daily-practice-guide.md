@@ -1,279 +1,174 @@
-# NBA 2K27 Daily Practice — Every Dribble + Scoring Move, How to Do Each One
+# NBA 2K27 Daily Practice — Every Scoring + Playmaking Move, How to Do Each One
 
-One routine, every day, covering **all** the moves a 6'10 point center needs. Each
-move has the input, step-by-step how to do it, how many reps, and what a good rep
-looks like. Go top to bottom; it takes about **30 minutes**.
+Two parts:
+- **Part 1: the daily circuit.** One routine (~40 min) that touches every move, with reps.
+- **Part 2: how to do every move.** The input and the steps for all of them: dribble
+  moves, jumpers, layups, dunks, every post move, every pass, and screens.
 
-Built for the target build in `build-minimums-guide.md`: 6'10, ~55–75 Ball Handle,
-86 Mid-Range, ~80 Driving/Standing Dunk. Your equippable dribble packages are in
-`dribble-moves-full.md` (at BH 55: Embiid/Jokic/KAT spins, Embiid stepbacks, Sengun
-combos; at BH 68 add Wembanyama crossovers).
+Built for the target build in `build-minimums-guide.md`: 6'10 point center, ~55–75
+Ball Handle, 86 Mid-Range, ~80 Driving/Standing Dunk, 89 Pass Accuracy. Equippable
+dribble packages are in `dribble-moves-full.md`.
 
-> **Reading the inputs:** PlayStation / Xbox (e.g. `R2/RT`). **RS** = right stick
-> (Pro Stick), **LS** = left stick. Dribble directions assume the **ball is in your
-> right hand**. With the ball in your left hand, mirror left and right; 2K reads the
-> stick relative to your ball hand.
+> **Reading the inputs:** PlayStation / Xbox, e.g. `Square/X`, `R2/RT`.
+> `Cross/A` · `Circle/B` · `Square/X` · `Triangle/Y` · `L1/LB` · `R1/RB` · `L2/LT` · `R2/RT`.
+> **RS** = right stick (Pro Stick), **LS** = left stick.
+> **Flick** = push and let go right away. **Hold** = push and keep it there.
+> Dribble directions assume the **ball is in your right hand**; mirror them with the
+> ball in your left hand.
 
-**Where:** Learn 2K → Scrimmage (no shot clock), or MyCOURT / The Gym with your
-MyPLAYER. **Setting:** Controller Settings → Pro Stick Orientation → **Absolute**, so
-stick directions stay the same whichever way you face.
+**Where:** Learn 2K → Scrimmage (no shot clock), or MyCOURT / The Gym.
+**Settings (Controller Settings):**
+- Pro Stick Orientation → **Absolute**.
+- Turn on **Lead To Basket Pass**, **Handoff/Pitch Pass**, and **Full Receiver
+  Control** if you want those three passes (they're off by default).
 
 ---
 
-## Daily checklist (30 min)
+# Part 1 — The daily circuit (~40 min)
 
-| # | Section | Moves | Time |
-|---|---------|-------|-----:|
-| 1 | Dribble moves | Hesitation, crossover, between the legs, behind the back, stepback, spin, moving breakdown, protect | 6 min |
-| 2 | Combos | 4 two-move chains into a shot | 4 min |
-| 3 | Jumper | Pull-up off the hesi, pull-up off the stepback | 4 min |
-| 4 | Finishing | Dunk, layup, euro, hop step, floater, reverse, step through | 7 min |
-| 5 | Post | Back down, drop step, hook, fade, spin, pump fake, up and under | 6 min |
-| 6 | Screens + boards | Pick and roll, pick and pop, alley-oop, putback | 3 min |
+★ = core move for your build: **5 reps**. Everything else: **3 reps**. Count clean
+reps, not attempts. Numbers (D1, P3…) point to the how-to in Part 2.
+
+| # | Block | Moves | Time |
+|---|-------|-------|-----:|
+| 1 | **Dribble** (top of the key, right hand then left) | ★D1 hesi · D2 cross · D3 between legs · D4 behind back · ★D5 stepback · ★D6 spin · D7 moving breakdown · D8 protect | 6 min |
+| 2 | **Jumpers** (both elbows) | ★J1 standing jumper · ★J2 pull-up off the hesi · ★J3 pull-up off the stepback — 10 per elbow on J3 | 5 min |
+| 3 | **Layups** (drive from each wing) | ★L1 normal · L2 scoop · ★L3 euro · L4 slow-step euro · L5 hop step · L6 spin layup · L7 floater · L8 reverse · ★L9 step through | 6 min |
+| 4 | **Dunks + boards** | ★K1 normal dunk · K2 two-hand · K3 dominant/off-hand · K4 rim hang · ★K5 alley-oop finish · ★K6 putback | 3 min |
+| 5 | **Post scoring** (right block, then left) | ★S1 go-to shot · ★S2 hook · ★S3 fade · S4 shimmy hook · S5 shimmy fade · S6 hop shot · S7 post layup · ★S8 post dunk · ★S9 up and under | 7 min |
+| 6 | **Post footwork + fakes** | F1 enter/face up · ★F2 back down · ★F3 drop step · F4 spin or drive · F5 pivot · F6 switch facing · ★F7 pump fake · F8 drive fake · F9 spin fake · F10 step-away · F11 disengage · F12 avoid steal | 6 min |
+| 7 | **Passing** (with a teammate cutting/rolling) | ★P1 normal · P2 bounce · P3 lob · ★P4 icon · P5 wrap · ★P6 alley-oop · P7 oop to self · P8 lead to basket · ★P9 skip · P10 get open · P11 handoff · P12 fake · P13 jump pass · P14 flashy · P15 full receiver control · P16 touch pass · ★P17 give and go | 5 min |
+| 8 | **Screens** | ★R1 call a screen · R2 adjust/flip the screen · ★R3 roll · ★R4 pop · R5 off-ball calls | 2 min |
 
 **Rules for every rep**
-1. **One clean flick, then back to center.** Two quick flicks = two moves.
-2. **Slow and correct first.** Half speed in week 1, game speed after.
-3. **Every combo ends in a shot or a pass.**
+1. **Flick means flick.** Push and return to center. Two quick flicks = two moves.
+2. **Hold means hold.** Most shots and post moves are a *held* stick; a flick gives a fake instead.
+3. **Slow and correct first.** Week 1 at half speed; game speed once 9 of 10 come out right.
+4. **Every rep ends in a shot or a pass.**
+
+**Short on time (15 min):** do only the ★ moves in blocks 2, 3, 5, and 7.
 
 ---
 
-## 1. Dribble moves (6 min)
+# Part 2 — How to do every move
 
-Stand at the top of the key. Do every move **5 times with the right hand, then 5
-with the left**.
+## Dribble moves
 
-### Hesitation / size-up
-- **Input:** flick RS **right** (toward the ball hand).
-- **How:**
-  1. Dribble in place at the top of the key.
-  2. Flick the RS toward the hand holding the ball and let go.
-  3. Your player stutters and sizes up. Then go: LS toward the rim.
-- **Good rep:** a quick freeze, then you go right away. Don't stand there after it.
+| # | Move | Input | How to do it | When |
+|---|------|-------|--------------|------|
+| D1 | **Hesitation / size-up** | Flick RS **right** (toward the ball hand) | Dribble → flick toward the ball hand → go right away with the LS | Freeze the defender before a drive or pull-up |
+| D2 | **Crossover** | Flick RS **up** | Jog toward the wing → one flick up → push LS the new way | Change direction going downhill |
+| D3 | **Between the legs** | Flick RS **left** | Standing or walking → one flick left → ball goes to the left hand | Safest hand switch |
+| D4 | **Behind the back** | Flick RS **down-left** | Moving forward → one diagonal flick → follow the ball with the LS | Switch hands away from a reaching defender |
+| D5 | **Stepback** | Flick RS **down** | 2 dribbles at the elbow → flick down → land, then shoot (J3) | Space for your mid-range |
+| D6 | **Spin** | Rotate RS a **full circle** | Drive → roll the RS all the way around → keep LS at the rim | Spin off a defender leaning on you |
+| D7 | **Moving breakdown** *(new)* | Hold **R2/RT** + flick RS **up** while driving | Start driving with sprint held → flick up → combo plays without stopping | Keep a drive going |
+| D8 | **Protect the ball** | Hold **L2/LT** while dribbling | Defender near → hold L2/LT → body between him and the ball | Reaching defenders |
 
-### Crossover
-- **Input:** flick RS **up**.
-- **How:**
-  1. Jog toward the wing with the LS.
-  2. Flick RS straight up once.
-  3. The ball switches hands; push the LS the new direction.
-- **Good rep:** the ball ends up in the other hand and you change direction.
+## Jumpers
 
-### Between the legs
-- **Input:** flick RS **left**.
-- **How:**
-  1. Ball in the right hand, standing or walking.
-  2. Flick RS left once.
-  3. The ball goes through your legs to the left hand.
-- **Good rep:** a hand switch without moving toward the defender. Your safest hand change.
+| # | Move | Input | How to do it | When |
+|---|------|-------|--------------|------|
+| J1 | **Standing jumper** | Hold **Square/X**, release on your cue — or pull **RS down** (rhythm shooting: down, then up in tempo) | Set feet → hold → release at the cue in `jumpshot-guide.md` | Catch and shoot, pick and pop |
+| J2 | **Pull-up off the hesi** | D1, then J1 | Hesi → shoot as the hesi ends, no extra dribble | Defender backs off |
+| J3 | **Pull-up off the stepback** | D5, then J1 | Stepback → shoot as you land | Defender is on you |
 
-### Behind the back
-- **Input:** flick RS **down-left**.
-- **How:**
-  1. Moving forward with the ball in the right hand.
-  2. Flick RS diagonally down-left once.
-  3. The ball goes behind your back to the left hand; follow it with the LS.
-- **Good rep:** the hand change happens away from the defender. Don't do it in traffic.
+## Layups
 
-### Stepback
-- **Input:** flick RS **down**.
-- **How:**
-  1. Drive 2 dribbles toward the elbow.
-  2. Flick RS straight down.
-  3. Your player hops back. Stop there (you shoot off it in section 3).
-- **Good rep:** a clear step of space between you and where you were.
+| # | Move | Input | How to do it | When |
+|---|------|-------|--------------|------|
+| L1 | **Normal layup** | **Square/X** in close range, or hold RS **up** | Drive → press once inside the paint | Nobody in front |
+| L2 | **Quick scoop** | Hold RS **left or right** while driving | Drive → hold toward the hand away from the defender | Contest on one side |
+| L3 | **Euro step** | RS **down-left** (or down-right) while driving, or **double-tap Square/X** | Drive → before the restricted area, one clean diagonal → two steps across | One defender between you and the rim |
+| L4 | **Slow-step euro** | During a euro, hold **L2/LT** | Start L3 → hold L2/LT during the gather | Defender is matching your euro |
+| L5 | **Hop step** | Hold **R2/RT** + RS **down-left/down-right** while driving, or tap Square/X while driving | Drive with sprint held → diagonal toward open space → land and go up | Defender set in front, space to one side |
+| L6 | **Spin layup** | Hold **R2/RT** + **double-tap Square/X** while driving, release R2/RT during the spin | Drive with sprint → double-tap → let go of sprint mid-spin | Room to spin past one defender |
+| L7 | **Floater / runner** | Hold RS **down** while driving, close range | Drive to the block area → hold down before the rim | Tall defender waiting under the rim |
+| L8 | **Reverse layup** | Hold RS **right** while driving the **right baseline** (left on the left baseline) | Baseline drive → hold toward the baseline under the rim | Use the rim to shield the ball |
+| L9 | **Step through** *(new)* | After your dribble ends: pump fake, then hold RS any direction | Pick up the ball → pump fake → hold RS before the fake ends → layup (or jumper from farther out) | Defender bit on the fake |
 
-### Spin
-- **Input:** rotate RS in a **full circle**.
-- **How:**
-  1. Drive toward the paint.
-  2. Roll the RS all the way around once (clockwise with the ball in your right hand).
-  3. Keep the LS pointed at the rim so the spin carries you toward it.
-- **Good rep:** you come out of the spin facing the rim, still moving.
+## Dunks + boards
 
-### Moving breakdown *(new in 2K27)*
-- **Input:** hold **R2/RT** and flick RS **up** while driving.
-- **How:**
-  1. Start a drive while holding R2/RT.
-  2. Keep holding R2/RT and flick RS up.
-  3. Your breakdown combo plays while you keep moving.
-- **Good rep:** no stop. If you stop, you weren't moving or holding sprint.
+Every dunk is timed on the **dunk meter**: release on the green window. It's bigger
+when you beat your man and smaller when a defender closes in the air.
 
-### Protect the ball
-- **Input:** hold **L2/LT** while dribbling.
-- **How:** with a defender near you, hold L2/LT; your body goes between him and the ball.
-- **Good rep:** the ball stays on the far side. (This is also how you post up in section 5.)
+| # | Move | Input | How to do it | When |
+|---|------|-------|--------------|------|
+| K1 | **Normal dunk** | Hold **R2/RT** + **Square/X** in close range | Sprint at the rim → press → time the meter | Open lane |
+| K2 | **Two-hand dunk** | Hold **R2/RT** + hold RS **up**, close range | Sprint → hold RS up → time the meter | Power finish in traffic |
+| K3 | **Dominant / off-hand dunk** | Hold **R2/RT** + hold RS **left or right** (the direction = the hand) | Sprint → hold toward the hand away from the defender | Keep the ball away from a shot blocker |
+| K4 | **Rim hang** | After an RS dunk, keep **R2/RT** held. LS = swing, RS up = pull up, RS left/right = lift legs | Dunk with RS → keep sprint held | Avoid landing on a defender |
+| K5 | **Alley-oop finish** | Press the **button shown on screen** when the meter hits the make window | Cut or roll → catch in the air → press the shown button on time | Lobs from teammates |
+| K6 | **Putback** | **Triangle/Y** to rebound, then go straight up (L1 / K1) | Crash → grab the board → shoot right away before the defense recovers | Offensive rebounds |
 
----
+## Post scoring
 
-## 2. Combos (4 min)
+Every post move starts by **holding L2/LT** (post up). The difference between a shot
+and a fake is **hold** vs **flick**.
 
-Each one ends in a shot. **5 reps of each.**
+| # | Move | Input (while holding L2/LT) | How to do it | When |
+|---|------|-----------------------------|--------------|------|
+| S1 | **Post go-to shot** | LS **neutral** (let go of it), then **hold RS up** | Post up → take your thumb off the LS → push RS straight up and hold → release on your cue | Your signature post shot; best when you've backed him down to your spot |
+| S2 | **Post hook** | LS neutral, **hold RS up-left or up-right** | Post up → let go of the LS → hold RS diagonally up toward the side you're shooting | Close range over a defender |
+| S3 | **Post fade** | **Hold RS left or right, away from the hoop** | Post up on the mid-block → hold RS away from the rim → release on your cue | Mid-post jumper; uses your 86 Mid |
+| S4 | **Shimmy hook** | Hold **R2/RT** + hold RS **up-left or up-right** | Post up → add sprint → hold RS diagonally up | Shoulder fake, then hook |
+| S5 | **Shimmy fade** | Hold **R2/RT** + hold RS **left or right** | Post up → add sprint → hold RS sideways | Shoulder fake, then fade |
+| S6 | **Post hop shot** | Hold LS **left, right, or down**, then tap **Square/X** — or hold **R2/RT** + hold RS **away from the hoop** | Post up → hold LS to the side → tap shoot | Hop into space for a short jumper |
+| S7 | **Post layup** | LS **toward the hoop** + hold RS **up-left or up-right** | Post up → push LS at the rim while holding RS diagonally up | Got a step on him |
+| S8 | **Post dunk** | Hold **R2/RT**, push **LS and RS both up** | Post up deep → add sprint → push both sticks up | Deep position, smaller defender |
+| S9 | **Up and under** | Flick RS (pump fake), then **let go of L2/LT** and hold RS again before the fake ends | Post up → flick RS → while he jumps, release L2/LT and hold RS to the open side → finish | He jumped at the fake |
 
-| Combo | How |
-|-------|-----|
-| **Hesi → crossover → drive** | Flick RS right (hesi), then RS up (cross), then LS toward the rim and finish |
-| **Between the legs → stepback → shot** | Flick RS left, then RS down, then shoot (Square/X) |
-| **Spin → floater** | Rotate RS on the drive, then hold RS down short of the rim |
-| **Moving breakdown → layup** | Hold R2/RT + flick RS up on the drive, then Square/X at the rim |
+## Post footwork + fakes
 
-Max 2–3 moves before you shoot or pass. Long combos at 6'10 get stolen.
+| # | Move | Input (while holding L2/LT) | How to do it | When |
+|---|------|-----------------------------|--------------|------|
+| F1 | **Enter / leave the post** | Hold L2/LT to post up; **release** it to face up | Hold to back in; let go to turn and face the basket | Face up for a jumper or a drive |
+| F2 | **Aggressive back down** | Hold **R2/RT** + LS **toward the defender** | Post up → add sprint → push into him for 1–3 dribbles | Move a smaller defender toward the rim |
+| F3 | **Drop step** | Hold LS **left or right toward the hoop**, then tap **Square/X** | Post up → hold LS to the side he isn't covering → tap shoot → swing around him | Defender on your hip |
+| F4 | **Spin or drive** | **Rotate RS** to either shoulder | Post up → feel his lean → spin the other way | He's leaning hard on one side |
+| F5 | **Pivot** | **Flick LS** any direction (holding the ball) | After picking up the ball → flick LS to pivot | Reset your feet without traveling |
+| F6 | **Switch facing** | **Flick RS up** | Post up → quick flick up (a *hold* up is the go-to shot) | Turn to face the other way in the post |
+| F7 | **Pump fake** | **Flick RS** any direction (holding the ball) | Post up → one quick flick | Get him in the air; set up S9 |
+| F8 | **Drive fake** | Hold **R2/RT** + flick RS **toward the inside shoulder** | Post up → add sprint → quick flick to the inside | Sell the drive middle |
+| F9 | **Spin fake** | Hold **R2/RT** + flick RS **toward the outside shoulder** | Post up → add sprint → quick flick to the outside | Sell the spin, then go the other way |
+| F10 | **Step-away** | Hold **R2/RT** + flick RS **down** | Post up → add sprint → quick flick down | Step out for space (then S3 or J1) |
+| F11 | **Disengage away** | **Release L2/LT** while holding LS **away from the basket** | Let go of post-up while pulling the LS out | Back out to reset or pass |
+| F12 | **Avoid steal** | **Flick RS down** | Post up → quick flick down | A defender is reaching from behind |
 
----
+## Passing
 
-## 3. Jumper — your money shot (4 min)
+Point the **LS** at the teammate you want for any pass below (unless noted).
 
-Your 86 Mid-Range is the point of these. **10 from each elbow** (20 total). Count makes.
+| # | Pass | Input | How to do it | When |
+|---|------|-------|--------------|------|
+| P1 | **Normal pass** | **Cross/A** | Aim LS → press | Most passes |
+| P2 | **Bounce pass** | Tap **Circle/B** | Aim LS → tap | Under a defender's hands, to a cutter |
+| P3 | **Lob pass** | **Triangle/Y** | Aim LS → press | Over a defender, entry to the post |
+| P4 | **Icon pass** | **R1/RB**, then the receiver's button; LS to lead him | Press R1/RB → icons appear → press his button | Pick exactly who gets it |
+| P5 | **Wrap pass** | **Double-tap Circle/B** | Aim LS → double-tap | Tight spaces; shields the ball, a bit slower |
+| P6 | **Alley-oop** | **Double-tap Triangle/Y** | Aim LS at the cutter/roller → double-tap | Roller or cutter heading at the rim |
+| P7 | **Alley-oop to self** | **Square/X + Triangle/Y** + LS toward the hoop | Open floor → press both → finish with the button shown | Fast break, nobody back |
+| P8 | **Lead to basket** *(setting)* | **Hold Triangle/Y** (he cuts), **release** to pass | Hold → receiver cuts to the rim → release when he's open | Backdoor cuts |
+| P9 | **Skip pass** | **Hold Cross/A** | Aim LS at the far side → hold | Swing it across the floor |
+| P10 | **Get open pass** | **Hold Circle/B** (teammate gets open), **release** to pass | Hold → he works open → release | Teammate is denied |
+| P11 | **Handoff** *(setting)* | **Hold Circle/B** (teammate comes to you) | Hold → he runs to the ball → handoff | Dribble handoffs at the elbow; with the setting on, hold Circle/B calls this |
+| P12 | **Fake pass** | **Triangle/Y + Circle/B** | Standing or driving → press both | Freeze help defense, then score |
+| P13 | **Jump pass** | **Square/X + Cross/A** | Standing or driving → press both | Kick out from a drive in the air |
+| P14 | **Flashy pass** | Hold **R1/RB** + push RS **toward the teammate** | Hold R1/RB → RS at him (no-look, behind the back) | Teammate behind you; bail out of a blocked drive |
+| P15 | **Full receiver control** *(setting)* | **Hold Circle/B**, move the receiver with LS, **release** to pass | Hold → steer him open → release | Set up a specific cut |
+| P16 | **Touch pass** | Press **Cross/A** again before the first receiver catches it; LS picks the second | Pass → aim LS at the next man → press before the catch | One-touch ball movement |
+| P17 | **Give and go** | **Hold Cross/A** until he catches it; keep holding, move with LS, **release** to get it back | Pass and keep holding → cut with the LS → let go when open | Pass to a guard, cut, get it back at the rim |
+| P18 | **Rolling inbound** | **Triangle/Y** on a baseline inbound with no defender near | Inbounding under your basket → press | Save clock after a make |
 
-### Pull-up off the hesitation
-- **Input:** flick RS right, then **hold Square/X** and release on your cue (or RS down for rhythm shooting).
-- **How:**
-  1. Dribble at the elbow.
-  2. Hesi (RS toward the ball hand).
-  3. As the hesi ends, go straight into the shot.
-- **Good rep:** no extra dribble between the hesi and the shot.
+## Screens + off-ball
 
-### Pull-up off the stepback
-- **How:**
-  1. Two dribbles toward the defender.
-  2. Flick RS down (stepback).
-  3. Shoot as you land.
-- **Good rep:** green or good release. Misses usually mean you shot during the stepback, not after it.
-
-Shot timing and visual cue settings are in `jumpshot-guide.md`.
-
----
-
-## 4. Finishing (7 min)
-
-Drive from the right wing, then the left wing. **5 of each move per side.**
-
-### Dunk
-- **Input:** hold **R2/RT** + push RS **up**, then time the **dunk meter**.
-- **How:**
-  1. Sprint (R2/RT) toward the rim.
-  2. Push RS up inside the paint.
-  3. Release on the meter's green window.
-- **Good rep:** green on the meter. The window is bigger when you beat your man and smaller when a defender closes in the air.
-
-### Normal layup
-- **Input:** **Square/X** while driving, or hold RS **up**.
-- **How:** drive in and press it once inside the paint.
-- **Good rep:** the easy finish when nobody is in front of you.
-
-### Euro step
-- **Input:** RS **down-left** or **down-right** while driving (or double-tap Square/X).
-- **How:**
-  1. Drive straight at an imaginary defender.
-  2. Before the restricted area, one clean diagonal to the side with room.
-  3. Two steps across, then the finish.
-- **Good rep:** you move sideways across the defender. If you get a floater instead, your diagonal read as straight down.
-
-### Hop step
-- **Input:** hold **R2/RT** + RS **down-left** or **down-right** while driving.
-- **How:**
-  1. Drive while holding R2/RT.
-  2. Keep holding and push the diagonal toward open space.
-  3. You jump-stop to that side and go up.
-- **Good rep:** you land in open space. Without R2/RT held, you get a euro instead.
-
-### Floater / runner
-- **Input:** hold RS **down** while driving, short of the rim.
-- **How:** drive to about the free-throw-line block area and hold RS down before you reach the rim.
-- **Good rep:** a soft shot over a tall defender waiting under the rim.
-
-### Reverse layup
-- **Input:** hold RS **toward the baseline** while driving along the baseline.
-- **How:** drive the baseline from the corner and hold RS toward the baseline as you go under the rim.
-- **Good rep:** you finish on the far side of the rim, with the rim between you and the defender.
-
-### Step through *(new in 2K27)*
-- **Input:** pump fake, then hold RS (or Square/X) in a direction **before the fake ends**.
-- **How:**
-  1. Drive and pick up the ball near the rim.
-  2. Tap Square/X to pump fake.
-  3. While the fake is still happening, hold RS to the side you want.
-  4. You step through into a layup (or a jumper if you're farther out).
-- **Good rep:** you step around the defender. Too late = a normal standing shot.
-
----
-
-## 5. Post (6 min)
-
-Get the ball on the right block, then the left block. Hold **L2/LT** to post up;
-**every post move starts with L2/LT held.** **5 reps of each move.**
-
-> Base post-up confirmed for 2K27; the move inputs are the same as 2K26. If one
-> doesn't register, check Learn 2K → Controls → Post Offense.
-
-### Back down
-- **Input:** hold **R2/RT** + LS toward the defender.
-- **How:** post up (L2/LT), then hold sprint and push LS into him for 1–2 dribbles.
-- **Good rep:** you move him a step closer to the rim. Don't back down more than 2–3 dribbles.
-
-### Drop step
-- **Input:** hold LS left/right **toward the hoop**, then tap **Square/X**.
-- **How:**
-  1. Post up with the defender on your back.
-  2. Push LS toward the rim side he's not covering.
-  3. Tap Square/X: you swing around him and go up.
-- **Good rep:** you end up between him and the rim. Follow with a dunk if you're close.
-
-### Post hook
-- **Input:** LS **neutral**, then hold RS **up-left** or **up-right**.
-- **How:** post up, let go of the LS, hold RS up toward the side you're shooting.
-- **Good rep:** a hook over the top from close range.
-
-### Post fade
-- **Input:** hold RS left/right **away from the hoop**.
-- **How:** post up on the mid-block, hold RS away from the rim, release on your cue.
-- **Good rep:** you fade back into space for a jumper; this one uses your Mid-Range.
-
-### Post spin
-- **Input:** rotate RS toward either shoulder.
-- **How:** post up, feel which side he's leaning on, spin the other way.
-- **Good rep:** you come out facing the rim.
-
-### Post pump fake
-- **Input:** flick RS any direction and let go.
-- **How:** post up and give one quick flick.
-- **Good rep:** a shot fake without leaving the ground.
-
-### Up and under
-- **Input:** after the pump fake, **let go of L2/LT** and hold RS before the fake ends.
-- **How:**
-  1. Post pump fake (flick RS).
-  2. During the fake: let go of L2/LT and hold RS toward the open side.
-  3. You step through under him and finish.
-- **Good rep:** the counter when he jumps at the fake.
-
----
-
-## 6. Screens + boards (3 min)
-
-**3 reps of each.**
-
-| Move | How |
-|------|-----|
-| **Pick and roll (you roll)** | Set the screen, roll to the rim, catch, dunk or layup |
-| **Pick and pop** | Set the screen, step out to the elbow, catch, pull-up (or hesi and drive if he runs at you) |
-| **Using a screen (you handle)** | Call a screen with **L1/LB**. Come off it with a hesi, then pull up or pass to the roller |
-| **Alley-oop finish** | Rolling to the rim: **Square/X** if the pass comes from your left, **Circle/B** from your right |
-| **Putback** | Miss on purpose, grab the board with **Triangle/Y**, and go straight back up |
-
----
-
-## Getting better week to week
-
-| Week | How you practice | Move on when |
-|------|------------------|--------------|
-| **1** | Half speed, no defender | Every input gives the right move 9 of 10 times, both hands |
-| **2** | Game speed, no defender | 14 of 20 on the section 3 jumpers |
-| **3** | Game speed vs an AI defender | You pick drive vs pull-up without pausing |
-| **4+** | Same routine, then play games | You use the stepback jumper and one post move every game |
-
-**Short on time (10 min)?** Do section 3 (jumper), the dunk and drop step from
-sections 4–5, and the step through.
+| # | Move | Input | How to do it | When |
+|---|------|-------|--------------|------|
+| R1 | **Call a screen** (with the ball) | Tap **L1/LB** (nearest big comes); hold L1/LB for plays (PlayVision) | Tap → wait for the screener → go off his shoulder | Pick and roll as the handler |
+| R2 | **Adjust / flip the screen** | Hold **Circle/B** + tap **L2/LT** or **R2/RT** to rotate; hold **Circle/B** + press **L3** to flip 180° | While the screen comes, rotate or flip it to the side you want | Screen set at the wrong angle |
+| R3 | **Roll** (you set it) | After the screen, LS to the rim; finish with K1/K5 | Screen → turn → sprint to the rim → catch → dunk or oop | Your best play as a big |
+| R4 | **Pop** (you set it) | After the screen, LS to the elbow/wing; catch → J1 or D1 | Screen → step out → catch → shoot, or hesi and drive if he runs at you | Use your 86 Mid |
+| R5 | **Off-ball calls** | **Cross/A** call for pass · **Circle/B** quick screen · **Triangle/Y** call for alley-oop · **Square/X** tell teammate to shoot · **L1/LB** call for a screen | Without the ball, press to ask | Get the AI to run what you want |
 
 ---
 
@@ -281,18 +176,22 @@ sections 4–5, and the step through.
 
 | Problem | Fix |
 |---------|-----|
-| Wrong dribble move | One clean flick back to center; check which hand has the ball |
-| Euro turns into a floater | Make one clear diagonal, or double-tap Square/X |
+| Post go-to shot comes out as a hook or a fade | The LS wasn't neutral, or the RS wasn't straight up. Thumb off the LS, push RS straight up and hold |
+| Switch facing instead of the go-to shot | You flicked RS up; **hold** it up |
+| Pump fake instead of a post shot | You flicked; hold the RS for shots |
+| Post move doesn't trigger | Keep L2/LT held (except during the up and under and disengage) |
+| Euro turns into a floater | One clean diagonal, or double-tap Square/X |
 | No hop step | Hold R2/RT first, then the diagonal |
 | Step through doesn't happen | Hold the direction while the pump fake is still going |
-| Post move doesn't trigger | Keep L2/LT held (except during the up and under) |
-| Pull-ups miss after a move | Shoot after the move finishes, not during it |
+| Pass goes to the wrong teammate | Use the icon pass (P4); or set the passing target in Controller Settings toward direction |
+| Lead to basket / handoff / full receiver control does nothing | Turn them on in Controller Settings |
 
 ---
 
-> **Sources** (inputs; checked Dec 2026): keymap.io's 2K27 dribble-move map (from the
-> in-game Learn 2K controls screens), allthings.how on 2K27's new controls (step
-> through, moving breakdown), itechguides' 2K27 layup controls, nba2klab's 2K27
-> controls and post pages (LT post-up base), and magicgameworld's 2K26 post-moves
-> guide (hook, fade, drop step, spin, up and under). Patches can change inputs; the
-> in-game Learn 2K → Controls screens are the final word.
+> **Sources** (checked Dec 2026): nba2klab's 2K27 post, layup, dunk, and pass control
+> pages (read off the in-game Learn 2K / Film Room controls screens; all 21 post moves
+> and 18 passes), keymap.io's 2K27 dribble map and control answers (dribble moves,
+> moving breakdown, dunk meter, screens), allthings.how on 2K27's new controls (step
+> through, screen adjust, flashy and wrap passes), and nba2klab's 2K27 base controls
+> (off-ball buttons). Patches can change inputs; the in-game Learn 2K → Controls
+> screens are the final word.
