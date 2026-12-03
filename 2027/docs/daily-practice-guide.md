@@ -1,9 +1,9 @@
 # NBA 2K27 Daily Practice — Every Scoring + Playmaking Move, How to Do Each One
 
 Two parts:
-- **Part 1: the daily circuit.** One routine (~40 min) that touches every move, with reps.
+- **Part 1: the daily circuit.** One routine (~45 min) that touches every move, with reps.
 - **Part 2: how to do every move.** The input and the steps for all of them: dribble
-  moves, jumpers, layups, dunks, every post move, every pass, and screens.
+  moves, triple threat, jumpers, layups, dunks, every post move, every pass, and screens.
 
 Built for the target build in `build-minimums-guide.md`: 6'10 point center, ~55–75
 Ball Handle, 86 Mid-Range, ~80 Driving/Standing Dunk, 89 Pass Accuracy. Equippable
@@ -24,15 +24,16 @@ dribble packages are in `dribble-moves-full.md`.
 
 ---
 
-# Part 1 — The daily circuit (~40 min)
+# Part 1 — The daily circuit (~45 min)
 
 ★ = core move for your build: **5 reps**. Everything else: **3 reps**. Count clean
 reps, not attempts. Numbers (D1, P3…) point to the how-to in Part 2.
 
 | # | Block | Moves | Time |
 |---|-------|-------|-----:|
-| 1 | **Dribble** (top of the key, right hand then left) | ★D1 hesi · D2 cross · D3 between legs · D4 behind back · ★D5 stepback · ★D6 spin · D7 moving breakdown · D8 protect | 6 min |
-| 2 | **Jumpers** (both elbows) | ★J1 standing jumper · ★J2 pull-up off the hesi · ★J3 pull-up off the stepback — 10 per elbow on J3 | 5 min |
+| 1 | **Dribble** (top of the key, right hand then left) | ★D1 hesi · D2 crossover · D3 in and out · D4 between legs · D5 behind back · ★D6 stepback · ★D7 crossover stepback · ★D8 spin · D9 half spin · D10 size-up · D11 signature combo · D12 breakdown combo · D13–D15 escapes · D16 quick protect · D17 hold off | 7 min |
+| 1b | **Triple threat** (catch at the elbow) | ★T2 large jab · T1 side jab · T3 mid stepover · T4 stepover · T5 back-to-basket stepover · ★T6 pump fake · T7 hesi escape · ★T8 stepback · T9 spin-out · T10 cross spin-out | 3 min |
+| 2 | **Jumpers** (both elbows) | ★J1 standing jumper · ★J2 pull-up off the hesi · ★J3 pull-up off the stepback (or crossover stepback) — 10 per elbow on J3 | 5 min |
 | 3 | **Layups** (drive from each wing) | ★L1 normal · L2 scoop · ★L3 euro · L4 slow-step euro · L5 hop step · L6 spin layup · L7 floater · L8 reverse · ★L9 step through | 6 min |
 | 4 | **Dunks + boards** | ★K1 normal dunk · K2 two-hand · K3 dominant/off-hand · K4 rim hang · ★K5 alley-oop finish · ★K6 putback | 3 min |
 | 5 | **Post scoring** (right block, then left) | ★S1 go-to shot · ★S2 hook · ★S3 fade · S4 shimmy hook · S5 shimmy fade · S6 hop shot · S7 post layup · ★S8 post dunk · ★S9 up and under | 7 min |
@@ -46,7 +47,7 @@ reps, not attempts. Numbers (D1, P3…) point to the how-to in Part 2.
 3. **Slow and correct first.** Week 1 at half speed; game speed once 9 of 10 come out right.
 4. **Every rep ends in a shot or a pass.**
 
-**Short on time (15 min):** do only the ★ moves in blocks 2, 3, 5, and 7.
+**Short on time (15 min):** do only the ★ moves in blocks 1, 2, 3, 5, and 7.
 
 ---
 
@@ -54,16 +55,45 @@ reps, not attempts. Numbers (D1, P3…) point to the how-to in Part 2.
 
 ## Dribble moves
 
+All flicks: push the RS and let go right away. Ball in the **right hand**; mirror with the left.
+
 | # | Move | Input | How to do it | When |
 |---|------|-------|--------------|------|
-| D1 | **Hesitation / size-up** | Flick RS **right** (toward the ball hand) | Dribble → flick toward the ball hand → go right away with the LS | Freeze the defender before a drive or pull-up |
-| D2 | **Crossover** | Flick RS **up** | Jog toward the wing → one flick up → push LS the new way | Change direction going downhill |
-| D3 | **Between the legs** | Flick RS **left** | Standing or walking → one flick left → ball goes to the left hand | Safest hand switch |
-| D4 | **Behind the back** | Flick RS **down-left** | Moving forward → one diagonal flick → follow the ball with the LS | Switch hands away from a reaching defender |
-| D5 | **Stepback** | Flick RS **down** | 2 dribbles at the elbow → flick down → land, then shoot (J3) | Space for your mid-range |
-| D6 | **Spin** | Rotate RS a **full circle** | Drive → roll the RS all the way around → keep LS at the rim | Spin off a defender leaning on you |
-| D7 | **Moving breakdown** *(new)* | Hold **R2/RT** + flick RS **up** while driving | Start driving with sprint held → flick up → combo plays without stopping | Keep a drive going |
-| D8 | **Protect the ball** | Hold **L2/LT** while dribbling | Defender near → hold L2/LT → body between him and the ball | Reaching defenders |
+| D1 | **Hesitation** | Flick RS **right** (toward the ball hand) | Dribble → flick toward the ball hand → go right away with the LS | Freeze the defender before a drive or pull-up |
+| D2 | **Crossover** | Flick RS **up-left** | Jog toward the wing → one diagonal flick up-left → push LS the new way | Change direction going downhill |
+| D3 | **In and out** | Flick RS **up** | Dribble → flick straight up → the ball fakes a cross and stays in your hand | Fake the crossover, keep going the same way |
+| D4 | **Between the legs** | Flick RS **left** | Standing or walking → one flick left → ball goes to the left hand | Safest hand switch |
+| D5 | **Behind the back** | Flick RS **down-left** | Moving forward → one diagonal flick → follow the ball with the LS | Switch hands away from a reaching defender |
+| D6 | **Stepback** | Flick RS **down** | 2 dribbles at the elbow → flick down → land, then shoot (J3) | Space for your mid-range |
+| D7 | **Crossover stepback** | Hold **R2/RT** + flick RS **down** | Drive 2 dribbles → hold sprint → flick down → you cross and step back into the other hand → shoot | Defender is sitting on your strong hand |
+| D8 | **Spin** | Rotate RS **clockwise** (full circle) | Drive → roll the RS all the way around → keep LS at the rim | Spin off a defender leaning on you |
+| D9 | **Half spin** | Rotate RS a **quarter circle, right → up** | Drive → quarter turn → you fake the spin and keep facing the rim | Sell the spin, then go back the other way |
+| D10 | **Signature size-up** | Flick RS **left and right** quickly, repeatedly | Stand dribble → left-right-left with the RS | Get the defender moving before a hesi or drive |
+| D11 | **Signature combo** | Flick RS **up twice** quickly | Standing or moving → up, up | A two-move package from your equipped combo |
+| D12 | **Breakdown combo** *(works on the move in 2K27)* | Hold **R2/RT** + flick RS **up** | Standing or driving with sprint held → flick up → combo plays without stopping | Keep a drive going |
+| D13 | **Hesitation escape** | Hold **R2/RT** + flick RS **right**, from a stand dribble | Standing → hold sprint → flick toward the ball hand → burst forward | Explode past a defender who's sitting |
+| D14 | **Escape crossover** | Hold **R2/RT** + flick RS **up-left** or **left**, from a stand dribble | Standing → hold sprint → flick | Burst to the other side |
+| D15 | **Behind-the-back escape** | Hold **R2/RT** + flick RS **down-left**, from a stand dribble | Standing → hold sprint → diagonal flick | Burst away behind your back |
+| D16 | **Quick protect** | Tap **L2/LT** while dribbling | Defender reaches → tap | Shield the dribble; also crabs a defender |
+| D17 | **Hold off defenders** | Hold **L2/LT** while dribbling | Defender trailing you → hold and keep driving | Stop him from getting around you |
+
+## Triple threat (before you dribble)
+
+You've caught the ball and haven't dribbled yet. Moves assume your **left foot is the
+pivot** (the default after a catch facing the basket).
+
+| # | Move | Input | How to do it | When |
+|---|------|-------|--------------|------|
+| T1 | **Side jab** | Flick RS **down-right** | Catch → flick → small jab to the side | Read whether he bites |
+| T2 | **Large jab** | Flick RS **right** | Catch → flick → big jab step toward the defender | Back him up, then shoot or drive |
+| T3 | **Mid stepover** | Flick RS **up** | Catch → flick up → step through the middle | Go right at the rim off the catch |
+| T4 | **Stepover** | Flick RS **left** or **up-left** | Catch → flick → step over to the left | Drive the other side off a jab |
+| T5 | **Back-to-basket stepover** | Flick RS **down-left** | Catch → flick → step through with your back turned | Get around a defender playing high |
+| T6 | **Pump fake** | Flick RS **down** | Catch → quick flick down | Get a closeout in the air |
+| T7 | **Hesitation escape** | Hold **R2/RT** + flick RS **left or right** | Catch → hold sprint → flick | Burst off the catch |
+| T8 | **Stepback** | Hold **R2/RT** + flick RS **down** | Catch → hold sprint → flick down → shoot | Space for a jumper right off the catch |
+| T9 | **Spin-out** | Rotate RS **clockwise** | Catch → roll the RS around | Spin into a drive |
+| T10 | **Cross spin-out** | Rotate RS **counter-clockwise** | Catch → roll it the other way | Spin out the other direction |
 
 ## Jumpers
 
@@ -71,7 +101,7 @@ reps, not attempts. Numbers (D1, P3…) point to the how-to in Part 2.
 |---|------|-------|--------------|------|
 | J1 | **Standing jumper** | Hold **Square/X**, release on your cue — or pull **RS down** (rhythm shooting: down, then up in tempo) | Set feet → hold → release at the cue in `jumpshot-guide.md` | Catch and shoot, pick and pop |
 | J2 | **Pull-up off the hesi** | D1, then J1 | Hesi → shoot as the hesi ends, no extra dribble | Defender backs off |
-| J3 | **Pull-up off the stepback** | D5, then J1 | Stepback → shoot as you land | Defender is on you |
+| J3 | **Pull-up off the stepback** | D6 (or D7 crossover stepback), then J1 | Stepback → shoot as you land | Defender is on you |
 
 ## Layups
 
@@ -180,6 +210,8 @@ Point the **LS** at the teammate you want for any pass below (unless noted).
 | Switch facing instead of the go-to shot | You flicked RS up; **hold** it up |
 | Pump fake instead of a post shot | You flicked; hold the RS for shots |
 | Post move doesn't trigger | Keep L2/LT held (except during the up and under and disengage) |
+| Crossover comes out as an in and out | You flicked straight up; crossover is **up-left** |
+| Stepback instead of crossover stepback | Hold R2/RT before the down flick |
 | Euro turns into a floater | One clean diagonal, or double-tap Square/X |
 | No hop step | Hold R2/RT first, then the diagonal |
 | Step through doesn't happen | Hold the direction while the pump fake is still going |
@@ -188,9 +220,11 @@ Point the **LS** at the teammate you want for any pass below (unless noted).
 
 ---
 
-> **Sources** (checked Dec 2026): nba2klab's 2K27 post, layup, dunk, and pass control
-> pages (read off the in-game Learn 2K / Film Room controls screens; all 21 post moves
-> and 18 passes), keymap.io's 2K27 dribble map and control answers (dribble moves,
+> **Sources** (checked Dec 2026): nba2klab's 2K27 dribble, triple threat, post, layup,
+> dunk, and pass control pages (read off the in-game Learn 2K / Film Room controls
+> screens; all dribble and triple threat moves, all 21 post moves, and 18 passes).
+> keymap.io lists the crossover as RS up; nba2klab's per-move data splits it into
+> crossover (up-left) and in and out (up), and this guide follows nba2klab. Also keymap.io's 2K27 dribble map and control answers (dribble moves,
 > moving breakdown, dunk meter, screens), allthings.how on 2K27's new controls (step
 > through, screen adjust, flashy and wrap passes), and nba2klab's 2K27 base controls
 > (off-ball buttons). Patches can change inputs; the in-game Learn 2K → Controls
